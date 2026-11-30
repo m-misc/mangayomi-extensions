@@ -8,7 +8,7 @@ Source _tukangkomikSource = Source(
   lang: "id",
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/id/tukangkomik/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/id/tukangkomik/icon.png",
   dateFormat: "MMM d, yyyy",
   dateFormatLocale: "tr",
 );

@@ -8,7 +8,7 @@ Source _mangasscansSource = Source(
   isNsfw: false,
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/fr/mangasscans/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/fr/mangasscans/icon.png",
   dateFormat: "MMMM d, yyyy",
   dateFormatLocale: "fr",
 );

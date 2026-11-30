@@ -8,7 +8,7 @@ Source _komikucomSource = Source(
   lang: "id",
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/id/komikucom/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/id/komikucom/icon.png",
   dateFormat: "MMMM dd, yyyy",
   dateFormatLocale: "id",
 );

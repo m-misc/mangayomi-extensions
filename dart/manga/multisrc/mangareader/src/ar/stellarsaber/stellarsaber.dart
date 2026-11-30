@@ -8,7 +8,7 @@ Source _stellarsaberSource = Source(
   isNsfw: false,
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/ar/stellarsaber/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/ar/stellarsaber/icon.png",
   dateFormat: "MMMMM dd, yyyy",
   dateFormatLocale: "ar",
 );

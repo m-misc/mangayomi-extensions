@@ -9,7 +9,7 @@ Source _anikigaSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/tr/anikiga/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/tr/anikiga/icon.png",
   dateFormat: "d MMMMM yyyy",
   dateFormatLocale: "tr",
 );

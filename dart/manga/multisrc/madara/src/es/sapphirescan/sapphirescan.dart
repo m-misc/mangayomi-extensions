@@ -8,7 +8,7 @@ Source _sapphirescanSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/sapphirescan/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/sapphirescan/icon.png",
   dateFormat: "MMMM dd, yyyy",
   dateFormatLocale: "es",
 );

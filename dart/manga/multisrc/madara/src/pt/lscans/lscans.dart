@@ -8,7 +8,7 @@ Source _lscansSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/pt/lscans/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/pt/lscans/icon.png",
   dateFormat: "dd/MM/yyyy",
   dateFormatLocale: "en",
 );

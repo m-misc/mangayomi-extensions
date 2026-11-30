@@ -8,7 +8,7 @@ Source _lelmangaSource = Source(
   lang: "fr",
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/fr/lelmanga/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/fr/lelmanga/icon.png",
   dateFormat: "MMMM d, yyyy",
   dateFormatLocale: "en",
 );

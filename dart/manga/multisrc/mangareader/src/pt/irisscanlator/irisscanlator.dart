@@ -8,7 +8,7 @@ Source _irisscanlatorSource = Source(
   isNsfw: false,
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/pt/irisscanlator/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/pt/irisscanlator/icon.png",
   dateFormat: "MMMM d, yyyy",
   dateFormatLocale: "pt-br",
 );

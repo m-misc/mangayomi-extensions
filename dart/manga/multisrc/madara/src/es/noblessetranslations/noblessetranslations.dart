@@ -8,7 +8,7 @@ Source _noblessetranslationsSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/noblessetranslations/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/noblessetranslations/icon.png",
   dateFormat: "MMMM d, yyyy",
   dateFormatLocale: "es",
 );

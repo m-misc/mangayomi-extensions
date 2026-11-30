@@ -9,7 +9,7 @@ Source _araznovelSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/tr/araznovel/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/tr/araznovel/icon.png",
   dateFormat: "d MMMM yyyy",
   dateFormatLocale: "en",
 );

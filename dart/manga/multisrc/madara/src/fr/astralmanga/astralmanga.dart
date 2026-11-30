@@ -9,7 +9,7 @@ Source _astralmangaSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/fr/astralmanga/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/fr/astralmanga/icon.png",
   dateFormat: "dd/mm/yyyy",
   dateFormatLocale: "fr",
 );

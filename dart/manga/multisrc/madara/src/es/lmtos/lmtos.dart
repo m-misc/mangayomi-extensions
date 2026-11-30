@@ -8,7 +8,7 @@ Source _lmtosSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/lmtos/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/lmtos/icon.png",
   dateFormat: "MMMM d, yyyy",
   dateFormatLocale: "es",
 );

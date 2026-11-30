@@ -3,7 +3,7 @@ const mangayomiSources = [{
   "lang": "zh",
   "baseUrl": "https://www.baozimh.com",
   "apiUrl": "",
-  "iconUrl": "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/javascript/icon/zh.baozimh.png",
+  "iconUrl": "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/javascript/icon/zh.baozimh.png",
   "typeSource": "single",
   "itemType": 0,
   "isNsfw": false,

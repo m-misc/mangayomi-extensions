@@ -3,7 +3,7 @@ const mangayomiSources = [{
     "lang": "all",
     "baseUrl": "https://torrentio.strem.fun",
     "apiUrl": "",
-    "iconUrl": "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/javascript/icon/all.debridindex.png",
+    "iconUrl": "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/javascript/icon/all.debridindex.png",
     "typeSource": "single",
     "isManga": false,
     "itemType": 1,

@@ -8,7 +8,7 @@ Source _merlinscansSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/tr/merlinscans/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/tr/merlinscans/icon.png",
   dateFormat: "MMMM dd, yyyy",
   dateFormatLocale: "tr",
 );

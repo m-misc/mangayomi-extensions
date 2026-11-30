@@ -8,7 +8,7 @@ Source _webtoonhattiSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/tr/webtoonhatti/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/tr/webtoonhatti/icon.png",
   dateFormat: "dd MMMM",
   dateFormatLocale: "tr",
 );

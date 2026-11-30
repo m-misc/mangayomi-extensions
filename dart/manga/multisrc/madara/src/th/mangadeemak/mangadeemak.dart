@@ -8,7 +8,7 @@ Source _mangadeemakSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/th/mangadeemak/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/th/mangadeemak/icon.png",
   dateFormat: "d MMMM yyyy",
   dateFormatLocale: "th",
 );

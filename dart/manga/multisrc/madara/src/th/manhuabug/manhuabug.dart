@@ -8,7 +8,7 @@ Source _manhuabugSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/th/manhuabug/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/th/manhuabug/icon.png",
   dateFormat: "d MMMM yyyy",
   dateFormatLocale: "en",
 );

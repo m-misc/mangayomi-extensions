@@ -3,7 +3,7 @@ const mangayomiSources = [{
   "lang": "zh",
   "baseUrl": "https://mikanani.me",
   "apiUrl": "",
-  "iconUrl": "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/javascript/icon/zh.mikan.png",
+  "iconUrl": "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/javascript/icon/zh.mikan.png",
   "typeSource": "torrent",
   "itemType": 1,
   "isNsfw": false,

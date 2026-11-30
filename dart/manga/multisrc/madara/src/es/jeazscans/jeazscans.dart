@@ -8,7 +8,7 @@ Source _jeazscansSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/jeazscans/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/jeazscans/icon.png",
   dateFormat: "d MMMM, yyyy",
   dateFormatLocale: "es",
 );

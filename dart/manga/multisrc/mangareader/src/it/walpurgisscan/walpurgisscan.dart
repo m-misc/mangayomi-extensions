@@ -8,7 +8,7 @@ Source _walpurgisscanSource = Source(
   isNsfw: false,
   typeSource: "mangareader",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/it/walpurgisscan/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/src/it/walpurgisscan/icon.png",
   dateFormat: "MMM d, yyyy",
   dateFormatLocale: "it",
 );

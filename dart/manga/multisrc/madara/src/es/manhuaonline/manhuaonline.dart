@@ -8,7 +8,7 @@ Source _manhuaonlineSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/manhuaonline/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/manhuaonline/icon.png",
   dateFormat: "dd 'de' MMMM 'de' yyyy",
   dateFormatLocale: "es",
 );

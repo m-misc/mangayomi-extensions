@@ -9,7 +9,7 @@ Source _taurusfansubSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/es/taurusfansub/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/es/taurusfansub/icon.png",
   dateFormat: "dd/MM/yyy",
   dateFormatLocale: "es",
 );

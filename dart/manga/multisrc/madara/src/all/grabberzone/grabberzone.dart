@@ -8,7 +8,7 @@ Source _grabberzoneSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/all/grabberzone/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/all/grabberzone/icon.png",
   dateFormat: "dd.MM.yyyy",
   dateFormatLocale: "en",
 );

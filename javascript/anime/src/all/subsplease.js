@@ -3,7 +3,7 @@ const mangayomiSources = [{
     "lang": "all",
     "baseUrl": "https://subsplease.org",
     "apiUrl": "",
-    "iconUrl": "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/javascript/icon/all.subsplease.png",
+    "iconUrl": "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/javascript/icon/all.subsplease.png",
     "typeSource": "torrent",
     "isManga": false,
     "itemType": 1,

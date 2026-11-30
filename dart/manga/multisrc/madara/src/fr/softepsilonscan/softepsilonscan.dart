@@ -8,7 +8,7 @@ Source _softepsilonscanSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/fr/softepsilonscan/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/fr/softepsilonscan/icon.png",
   dateFormat: "dd/MM/yy",
   dateFormatLocale: "fr",
 );

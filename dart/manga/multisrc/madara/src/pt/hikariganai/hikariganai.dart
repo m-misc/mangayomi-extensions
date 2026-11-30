@@ -8,7 +8,7 @@ Source _hikariganaiSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/main/dart/manga/multisrc/madara/src/pt/hikariganai/icon.png",
+      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/pt/hikariganai/icon.png",
   dateFormat: "d 'de' MMMM 'de' yyyy",
   dateFormatLocale: "pt-br",
 );
