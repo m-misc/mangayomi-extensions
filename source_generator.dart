@@ -101,7 +101,7 @@ List<Source> _searchJsSources(Directory dir) {
 		      ? fallbackPath
 		      : configuredPath;
 
-		  return "https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/$branchName/javascript/$path";
+		  return "https://raw.githubusercontent.com/tunacore/mangayomi-extensions/$branchName/javascript/$path";
 		}();
               if (sourceJson["id"] != null) {
                 source = source..id = int.tryParse("${sourceJson["id"]}");
