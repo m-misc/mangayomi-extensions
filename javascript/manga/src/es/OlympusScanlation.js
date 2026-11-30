@@ -7,7 +7,7 @@ const mangayomiSources = [{
     "typeSource": "single",
     "itemType": 0,
     "version": "1.0.0",
-    "pkgPath": "",
+    "pkgPath": "manga/src/es/OlympusScanlation.js",
     "notes": "Full: Filters (Comic/Novel) + HD Icon"
 }];
 

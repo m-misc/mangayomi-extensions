@@ -87,8 +87,22 @@ List<Source> _searchJsSources(Directory dir) {
                 ..sourceCodeLanguage = 1
                 ..appMinVerReq =
                     sourceJson["appMinVerReq"] ?? defaultSource.appMinVerReq
-                ..sourceCodeUrl =
-                    "https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/$branchName/javascript/${sourceJson["pkgPath"] ?? sourceJson["pkgName"]}";
+		..sourceCodeUrl = () {
+		  final configuredPath =
+		      (sourceJson["pkgPath"] as String?)?.trim();
+
+		  final fallbackPath =
+		      entity.path.replaceAll('\\', '/').replaceFirst(
+			RegExp(r'^javascript/'),
+			'',
+		      );
+
+		  final path = configuredPath == null || configuredPath.isEmpty
+		      ? fallbackPath
+		      : configuredPath;
+
+		  return "https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/$branchName/javascript/$path";
+		}();
               if (sourceJson["id"] != null) {
                 source = source..id = int.tryParse("${sourceJson["id"]}");
               }
