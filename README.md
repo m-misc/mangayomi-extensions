@@ -43,7 +43,7 @@ https://mangayomi-forked.github.io/mangayomi-extensions/novel_index.json
 
 ## License
 
-    Copyright 2023 Moustapha Kodjo Amadou
+    Copyright 2026 mangayomi-forked
 
     Licensed under the Apache License, Version 2.0 (the "License");
     you may not use this file except in compliance with the License.
